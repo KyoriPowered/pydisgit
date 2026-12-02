@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">= 3.12"
 dependencies = [
   "quart [dotenv] ~= 0.20.0",
-  "httpx (>=0.28.1,<0.29.0)",
+  "httpx (>=0.29.0,<0.30.0)",
   "hypercorn[uvloop] (>=0.18.0,<0.19.0)"
 ]
 
